@@ -16,7 +16,7 @@ import { motion } from "framer-motion";
 const inter = Inter({ subsets: ['latin'] });
 
 export default function Home() {
-  const words = ["AI & ML Enthusiast", "Data Analyst", "MERN Stack Developer"];
+  const words = ["AI Practitioner", "ML Integrations", "Full Stack Developer"];
   return (
     <>
       <Head>
@@ -67,7 +67,7 @@ export default function Home() {
               </p>
               <div className="flex items-center justify-center md:justify-start gap-5">
                 <Link
-                  href="/resume_anurag.pdf"
+                  href="/Anurag_Resume_Main.pdf"
                   target={"_blank"}
                   className="flex items-center bg-dark dark:bg-light dark:text-dark text-light p-2.5 px-6 rounded-lg text-lg font-semibold hover:bg-light dark:hover:bg-dark dark:hover:text-light hover:text-dark border-2 border-solid border-transparent dark:hover:border-light hover:border-dark"
                   // download={true}
